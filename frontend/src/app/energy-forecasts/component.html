@@ -1,0 +1,17 @@
+<h2>Energy Forecasts</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Timestamp</th>
+      <th>Predicted Generation</th>
+      <th>Predicted Consumption</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let forecast of forecasts">
+      <td>{{ forecast.timestamp | date:'medium' }}</td>
+      <td>{{ forecast.predicted_generation }}</td>
+      <td>{{ forecast.predicted_consumption }}</td>
+    </tr>
+  </tbody>
+</table>

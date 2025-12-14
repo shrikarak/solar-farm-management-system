@@ -1,0 +1,23 @@
+<h2>Sensor Data</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Timestamp</th>
+      <th>Voltage</th>
+      <th>Current</th>
+      <th>Temperature</th>
+      <th>Solar Irradiance</th>
+      <th>Power Output</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let data of sensorData">
+      <td>{{ data.timestamp | date:'medium' }}</td>
+      <td>{{ data.voltage }}</td>
+      <td>{{ data.current }}</td>
+      <td>{{ data.temperature }}</td>
+      <td>{{ data.solar_irradiance }}</td>
+      <td>{{ data.power_output }}</td>
+    </tr>
+  </tbody>
+</table>

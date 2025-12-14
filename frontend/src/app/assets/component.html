@@ -1,0 +1,21 @@
+<h2>Assets</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Asset Type</th>
+      <th>Manufacturer</th>
+      <th>Model</th>
+      <th>Installation Date</th>
+      <th>Warranty Information</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let asset of assets">
+      <td>{{ asset.asset_type }}</td>
+      <td>{{ asset.manufacturer }}</td>
+      <td>{{ asset.model }}</td>
+      <td>{{ asset.installation_date | date }}</td>
+      <td>{{ asset.warranty_information }}</td>
+    </tr>
+  </tbody>
+</table>

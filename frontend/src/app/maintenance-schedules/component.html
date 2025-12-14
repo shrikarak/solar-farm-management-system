@@ -1,0 +1,17 @@
+<h2>Maintenance Schedules</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Task Name</th>
+      <th>Due Date</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let schedule of schedules">
+      <td>{{ schedule.task_name }}</td>
+      <td>{{ schedule.due_date | date }}</td>
+      <td>{{ schedule.status }}</td>
+    </tr>
+  </tbody>
+</table>

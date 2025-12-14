@@ -1,0 +1,19 @@
+<h2>Faults</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Timestamp</th>
+      <th>Description</th>
+      <th>Severity</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let fault of faults">
+      <td>{{ fault.timestamp | date:'medium' }}</td>
+      <td>{{ fault.description }}</td>
+      <td>{{ fault.severity }}</td>
+      <td>{{ fault.status }}</td>
+    </tr>
+  </tbody>
+</table>

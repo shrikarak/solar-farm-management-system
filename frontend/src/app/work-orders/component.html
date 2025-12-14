@@ -1,0 +1,15 @@
+<h2>Work Orders</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Description</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let order of workOrders">
+      <td>{{ order.description }}</td>
+      <td>{{ order.status }}</td>
+    </tr>
+  </tbody>
+</table>

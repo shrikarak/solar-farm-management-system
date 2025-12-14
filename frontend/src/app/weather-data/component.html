@@ -1,0 +1,21 @@
+<h2>Weather Data</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Timestamp</th>
+      <th>Temperature</th>
+      <th>Humidity</th>
+      <th>Wind Speed</th>
+      <th>Solar Irradiance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let data of weatherData">
+      <td>{{ data.timestamp | date:'medium' }}</td>
+      <td>{{ data.temperature }}</td>
+      <td>{{ data.humidity }}</td>
+      <td>{{ data.wind_speed }}</td>
+      <td>{{ data.solar_irradiance }}</td>
+    </tr>
+  </tbody>
+</table>

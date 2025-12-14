@@ -1,0 +1,17 @@
+<h2>KPIs</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Timestamp</th>
+      <th>Performance Ratio</th>
+      <th>Energy Performance Index</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let kpi of kpis">
+      <td>{{ kpi.timestamp | date:'medium' }}</td>
+      <td>{{ kpi.performance_ratio }}</td>
+      <td>{{ kpi.energy_performance_index }}</td>
+    </tr>
+  </tbody>
+</table>
